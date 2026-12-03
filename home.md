@@ -31,7 +31,7 @@ This wiki is maintained by a growing community of hobbyists, preppers, tinkerers
 
 ## Networks We Cover
 
-This wiki focuses primarily on [**Meshtastic**](https://meshtastic.org/)  and [**MeshCore**](https://meshcore.co.uk/), but we're protocol-friendly. If you're experimenting with other off-grid or decentralized comms (AREDN, Reticulum, LoRa-based projects) there's space here for that too.
+This wiki focuses primarily on [**Meshtastic**](https://meshtastic.org/)  and [**MeshCore**](https://meshcore.io/), but we're protocol-friendly. If you're experimenting with other off-grid or decentralized comms (AREDN, Reticulum, LoRa-based projects) there's space here for that too.
 
 
 ## Get Involved
